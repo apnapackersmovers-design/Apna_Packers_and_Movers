@@ -1,4 +1,4 @@
-
+﻿
 
 <!DOCTYPE html>
 
@@ -140,6 +140,7 @@
 <meta name='url' content='https://www.apnapackersmovers.com/'/> 
 
 <link rel="canonical" href="https://www.apnapackersmovers.com/"/>
+<link rel="alternate" type="text/plain" title="LLM Context (llms.txt)" href="https://www.apnapackersmovers.com/llms.txt" />
 
 <meta name="yandex-verification" content="5f77057a20071caa" />
 
@@ -238,12 +239,12 @@
   ],
   "geo": {
     "@type": "GeoCoordinates",
-    "latitude": "22.773068",
-    "longitude": "75.907127"
+    "latitude": "22.773946",
+    "longitude": "75.905859"
   },
   "priceRange": "$",
   "sameAs": [
-    "https://share.google/sI7FbAGb2zVvBd10r",
+    "https://maps.google.com/?cid=3000153235388063118",
     "https://www.facebook.com/apmindore",
     "https://twitter.com/MoversApna",
     "https://www.youtube.com/channel/UCudEHzL2ds-Mw51CayGce-w",
@@ -251,115 +252,124 @@
     "https://www.linkedin.com/in/apnapackersindore/",
     "https://www.justdial.com/Indore/Apna-Packers-Movers-Behind-Metro-Mall-Dewas-Naka/0731PX731-X731-180424161528-I7E9_BZDET",
     "https://www.sulekha.com/apna-packers-movers-dewas-naka-indore-contact-address",
-    "https://www.indiamart.com/apnapackersmovers-indore/",
-    "https://www.google.com/maps?q=26.7133385,88.4070532&z=17&hl=en"
+    "https://www.indiamart.com/apnapackersmovers-indore/"
   ],
-  "hasMap": "https://share.google/sI7FbAGb2zVvBd10r",
+  "hasMap": "https://maps.google.com/?cid=3000153235388063118",
   "areaServed": [
     "Indore",
     "Vijay Nagar",
+    "Scheme 78",
+    "Scheme 54",
+    "Mahalaxmi Nagar",
+    "Nipania",
     "Palasia",
     "Bhawarkuan",
+    "Geeta Bhawan",
+    "LIG Square",
     "Rajwada",
     "Rau",
     "Super Corridor",
     "Dewas Naka",
+    "Pithampur",
+    "Ujjain",
+    "Dewas",
     "Madhya Pradesh",
     "Mumbai",
     "Pune",
     "Delhi NCR",
     "Bangalore",
-    "Gujarat",
-    "West Bengal",
-    "Darjeeling",
-    "Siliguri",
-    "Matigara"
+    "Gujarat"
   ]
 }
 </script>
 
     <script type="application/ld+json">
-
 {
-
   "@context": "https://schema.org",
-
   "@type": "FAQPage",
-
-  "mainEntity": [{
-
-    "@type": "Question",
-
-    "name": "How do I find reliable packers and movers Indore?",
-
-    "acceptedAnswer": {
-
-      "@type": "Answer",
-
-      "text": "To look for reliable packers and movers Indore, consider factors like affordability, easy online booking, safe packing materials, and verified drivers, just like Apna Packers Movers."
-
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Indore me household shifting ke liye best packers and movers kaun se hain?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Apna Packers & Movers Indore me sabse reliable aur verified relocation company hai. Hum 100% zero-damage guarantee, multi-layer bubble packing, trained staff aur on-time delivery provide karte hain. Vijay Nagar, Palasia, Dewas Naka, Rau aur pure Indore me hamari local aur intercity services available hain. Free survey aur transparent quote ke liye direct call karein."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Indore me local house shifting (1 BHK, 2 BHK, 3 BHK) ke approximate charges kya hote hain?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Apna Packers & Movers Indore me local shifting charges saman ke volume aur distance par depend karte hain. Generally 1 BHK shifting approx ₹3,500 – ₹6,000, 2 BHK shifting approx ₹6,500 – ₹11,000, aur 3 BHK shifting approx ₹10,500 – ₹16,000 tak hoti hai. Isme complete packing, loading, transport aur unloading shamil hota hai bina kisi hidden cost ke."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kya shifting ke time koi hidden charges ya toll/parking extra add hota hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nahi, Apna Packers & Movers complete transparent pricing par kaam karta hai. Jo quotation advance me di jati hai, wahi final rate hota hai. Packing material, labor, loading, transport aur unloading sabhi fixed quotation me shamil rehte hain."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Electronic appliances (TV, Refrigerator, AC) aur fragile kanch ke saman ki packing kaise ki jati hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hum LED TV aur electronics ke liye customized thermocol sheets, 3-layer bubble wrap aur heavy-duty corrugated cartons use karte hain. Crockery aur mandir ke saman ke liye special foam padding aur separate fragile boxes diye jate hain taki transit me zero scratch aur zero damage rahe."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kya Indore se dusre shehar (Mumbai, Pune, Delhi, Bangalore) bike aur car transport ki suvidha hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ji haan, hum pure bharat me safe bike aur car carrier transport deliver karte hain. Two-wheelers ke liye scratch-proof wrapping aur enclosed carrier me secure tie-down kiya jata hai. Door-to-door pickup aur delivery with insurance coverage uplabdh hai."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kya shifting ke dauran saman ka transit insurance hota hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Haan, long-distance aur intercity shifting ke liye hum comprehensive transit insurance facility provide karte hain. Shifting ke waqt kisi bhi unforced road issue ya accidental damage se aapka keemti saman 100% financially safe aur protected rehta hai."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Apna Packers & Movers Indore ke kin-kin areas me service dete hain?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hum pure Indore metropolitan area me active hain—Vijay Nagar, Palasia, Dewas Naka, Mahalaxmi Nagar, Scheme 78, Scheme 54, Nipania, LIG, Bhawarkuan, Geeta Bhawan, Annapurna, Rau, Super Corridor, Pithampur aur Bypass Road. Kisi bhi area me within 2 hours team inspection ya pickup arrange ho jati hai."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ghar renovation ya temporary shifting ke dauran saman rakhne ke liye warehouse storage milta hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ji haan, Dewas Naka / Manglia Indore me hamara 24x7 CCTV monitored, secure aur pest-free warehouse available hai. Aap apna household saman, office inventory ya personal luggage weekly, monthly ya long-term basis par safe rakh sakte hain."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Offices aur commercial corporate shifting ke liye kya facilities hain?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hum corporate offices, IT companies aur commercial shops ke liye weekend/night shifting provide karte hain taki business operations disturb na hon. Workstations, office computers, network servers aur files ko tagged boxes me systematic pack aur set kiya jata hai."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Shifting ke kitne din pehle booking karwani chahiye?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Same-day emergency shifting bhi uplabdh hai, lekin best experience aur preferred morning slot ke liye move date se 1 ya 2 din pehle pre-book karna behtar rehta hai. Isse hamari team pehle aakar packing survey free me kar leti hai."
+      }
     }
-
-  },{
-
-    "@type": "Question",
-
-    "name": "What steps do packers and movers Indore take to secure the safety of my belongings during transit?",
-
-    "acceptedAnswer": {
-
-      "@type": "Answer",
-
-      "text": "We secure your goods by using high-quality packing materials, ensuring careful loading/unloading, employing verified drivers, and providing optional transit insurance for safety."
-
-    }
-
-  },{
-
-    "@type": "Question",
-
-    "name": "Are there any extra charges for moving fragile or useful items with packers and movers Indore?",
-
-    "acceptedAnswer": {
-
-      "@type": "Answer",
-
-      "text": "No, Apna Packers Movers does not charge any hidden or extra prices for transporting fragile or high-value household items."
-
-    }
-
-  },{
-
-    "@type": "Question",
-
-    "name": "What is the calculated time frame for a local move managed by packers and movers Indore?",
-
-    "acceptedAnswer": {
-
-      "@type": "Answer",
-
-      "text": "Estimated delivery time depends on distance, peak traffic hours, and move size. We typically complete local shifts within Indore in a few hours."
-
-    }
-
-  },{
-
-    "@type": "Question",
-
-    "name": "Are there any specific items that packers and movers Indore cannot transport?",
-
-    "acceptedAnswer": {
-
-      "@type": "Answer",
-
-      "text": "Apna Packers Movers refrains from transporting illegal, hazardous, flammable, or law-restricted items."
-
-    }
-
-  }]
-
+  ]
 }
-
 </script>
 
 
@@ -1705,7 +1715,7 @@ footer .copy {
             <div class="col-sm-4 wow zoomIn" data-wow-delay="0.3s">
                 <h4>CONTACT INFO</h4>
                 <div class="contact-info">
-                    <span><i class="fa fa-map-marker"></i><strong>Main Branch (Indore):</strong> <a href="https://share.google/sI7FbAGb2zVvBd10r" target="_blank" rel="noopener noreferrer" style="color:#ccc;">Shop B-3, Goyal Compound, Dewas Naka, TT Nagar, Lasudia Mori, Indore, MP 452010 (<span style="color:#ffcc00; text-decoration:underline;">Google Maps</span>)</a></span>
+                    <span><i class="fa fa-map-marker"></i><strong>Main Branch (Indore):</strong> <a href="https://maps.google.com/?cid=3000153235388063118" target="_blank" rel="noopener noreferrer" style="color:#ccc;">Shop no. B, 2, Dewas Naka, TT Nagar, Lasudia Mori, Indore, MP 452010 (<span style="color:#ffcc00; text-decoration:underline;">Google Maps</span>)</a></span>
                     <span><i class="fa fa-map-marker"></i><strong>West Bengal Branch:</strong> <a href="https://www.google.com/maps?q=26.7133385,88.4070532&z=17&hl=en" target="_blank" rel="noopener noreferrer" style="color:#ccc;">Shishudangi Road, Thokkar, Beside SBI ATM, Near Panchmukhi Hanuman Mandir, Matigara, Dist. Darjeeling, WB - 734010 (<span style="color:#ffcc00; text-decoration:underline;">Google Maps</span>)</a></span>
                     <span><i class="fa fa-phone"></i><a href="tel:+919806470899" style="color:#ccc;"><i class="fa fa-phone"></i> +91 9806470899</a>, <a href="tel:+918827650499" style="color:#ccc;">+91 8827650499</a></span>
                     <span><i class="fa fa-envelope"></i> apnapackersmovers@gmail.com</span>

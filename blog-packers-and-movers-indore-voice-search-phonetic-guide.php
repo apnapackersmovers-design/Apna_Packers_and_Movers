@@ -47,6 +47,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta name="robots" content="index,follow,all" />
 <meta name="author" content="Apna Packers and Movers" />
 <link rel="canonical" href="https://www.apnapackersmovers.com/blog-packers-and-movers-indore-voice-search-phonetic-guide.php"/>
+<link rel="alternate" type="text/plain" title="LLM Context (llms.txt)" href="https://www.apnapackersmovers.com/llms.txt" />
 
 <!-- Resource Preconnects -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -62,6 +63,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 .float { position:fixed; width:60px; height:60px; bottom:20px; left:20px; background-color:#25d366; color:#FFF; border-radius:50px; text-align:center; font-size:30px; box-shadow: 2px 2px 3px #999; z-index:100; }
 .my-float { margin-top:16px; }
 .aeo-box { background:#eef7ff; border-left:5px solid #A91B1B; padding:22px 26px; margin:24px 0; border-radius:6px; font-size:15.5px; line-height:1.85; box-shadow: 0 2px 10px rgba(0,0,0,0.04); }
+.geo-fact-box { background:#f8fafc; border:1px solid #cbd5e1; border-top:4px solid #0f172a; padding:20px 24px; margin:24px 0; border-radius:6px; font-size:14.8px; line-height:1.8; }
 .kw-badge-section { background:#fff8e6; border:1px solid #ffe0b2; padding:18px 22px; border-radius:6px; margin:22px 0; font-size:14px; line-height:1.75; }
 article p { font-size:15.5px; line-height:1.88; color:#333; margin-bottom:22px; }
 article h2 { font-weight:700; color:#111; margin-top:38px; margin-bottom:18px; font-size:22px; border-bottom:2px solid #A91B1B; padding-bottom:10px; display:inline-block; line-height:1.4; }
@@ -93,21 +95,41 @@ article ul li, article ol li { font-size:15.5px; line-height:1.85; margin-bottom
   },
   "headline": "Packers and Movers Indore (Indoor) Verified Service Directory & Booking Checklist 2026",
   "description": "Looking for packers and movers indoor or indore? Access our 24x7 verified relocation contact helpline, quick WhatsApp booking, and Dewas Naka depot rates.",
+  "keywords": "packers and movers indore, packers and movers indoor, movers and packers indoor, indore packers movers phone number, dewas naka movers",
+  "inLanguage": "en-IN",
   "image": "https://www.apnapackersmovers.com/media/fleet-gallery/1.jpg",
   "author": {
     "@type": "Organization",
-    "name": "Apna Packers and Movers"
+    "name": "Apna Packers and Movers",
+    "url": "https://www.apnapackersmovers.com/"
   },
   "publisher": {
     "@type": "Organization",
     "name": "Apna Packers and Movers",
+    "url": "https://www.apnapackersmovers.com/",
+    "telephone": "+91-9806470899",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Shop B-3, Goyal Compound, Dewas Naka, TT Nagar, Lasudia Mori",
+      "addressLocality": "Indore",
+      "addressRegion": "MP",
+      "postalCode": "452010",
+      "addressCountry": "IN"
+    },
     "logo": {
       "@type": "ImageObject",
       "url": "https://www.apnapackersmovers.com/img/latest_logo.jpg"
     }
   },
-  "datePublished": "2026-11-05",
-  "dateModified": "2026-11-05"
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      ".aeo-box",
+      "article h2"
+    ]
+  },
+  "datePublished": "2026-12-11",
+  "dateModified": "2026-12-11"
 }
 </script>
 
@@ -256,7 +278,7 @@ header .container-fluid { max-width: 1250px !important; margin: 0 auto !importan
     <div class="container-fluid"> 
         <div class="row header">
             <div class="header-logo-col">
-                <a title="Packers and movers in Indore" href="https://www.apnapackersmovers.com" id="logo" style="background:none!important;">
+                <a title="Packers and movers in Indore" href="https://www.apnapackersmovers.com/" id="logo" style="background:none!important;">
                     <div class="logo-badge">
                         <img src="https://www.apnapackersmovers.com/img/latest_logo.jpg" alt="Apna Packers and Movers Indore" width="44" height="44" style="height:44px; width:auto; aspect-ratio:200/175;">
                         <div class="logo-brand-text">
@@ -275,7 +297,7 @@ header .container-fluid { max-width: 1250px !important; margin: 0 auto !importan
             <div class="header-nav-col">
                 <nav class="main-menu navbar-main-slide">
                     <ul class="nav navbar-nav navbar-main">
-                        <li class="dropdown"><a href="https://www.apnapackersmovers.com">HOME</a></li>
+                        <li class="dropdown"><a href="https://www.apnapackersmovers.com/">HOME</a></li>
                         <li class="dropdown"><a href="https://www.apnapackersmovers.com/packers-and-movers-in-indore-about.php">About Us</a></li>
                         <li class="dropdown">
                             <a data-toggle="dropdown" class="dropdown-toggle border-hover-color1" href="#">Services<i class="fa fa-angle-down"></i></a>
@@ -291,7 +313,7 @@ header .container-fluid { max-width: 1250px !important; margin: 0 auto !importan
                         <li class="dropdown"><a href="https://www.apnapackersmovers.com/packers-and-movers-in-indore-process.php">Process</a></li>
                         <li><a href="https://www.apnapackersmovers.com/packers-and-movers-in-indore-contact.php">Contact</a></li>
                         <li><a href="https://www.apnapackersmovers.com/packers-and-movers-in-indore-blogs.php">Blogs</a></li>
-                        <li><a href="https://www.apnapackersmovers.com/case-study-packers-movers-indore.php">Case Studies</a></li>
+                        <li><a href="https://www.apnapackersmovers.com/case-study-real-customer-experiences-indore.php">Case Studies</a></li>
                     </ul>
                 </nav>
                 <a class="header-cta-btn" href="tel:+919806470899">
@@ -593,7 +615,7 @@ footer .copy {
                     <a href="https://www.apnapackersmovers.com/packers-and-movers-in-indore-branch.php">Branches</a>
                     <a href="https://www.apnapackersmovers.com/packers-and-movers-in-indore-contact.php">Contact</a>
                     <a href="https://www.apnapackersmovers.com/packers-and-movers-in-indore-blogs.php">Blogs</a>
-                    <a href="https://www.apnapackersmovers.com/case-study-packers-movers-indore.php">Case Studies</a>
+                    <a href="https://www.apnapackersmovers.com/case-study-real-customer-experiences-indore.php">Case Studies</a>
                 </nav>
             </div>
 
